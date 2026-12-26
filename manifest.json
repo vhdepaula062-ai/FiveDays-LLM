@@ -1,0 +1,48 @@
+{
+  "name": "FiveDays-Qwen-Coder-V1-Preview",
+  "version": "1.0.0-preview",
+  "status": "experimental_candidate_not_promoted",
+  "base_model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "base_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "base_license": "Apache-2.0",
+  "base_license_source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/resolve/c03e6d358207e414f1eca0bb1891e29f1db0e242/LICENSE",
+  "checkpoint": "V77",
+  "source_archive_sha256": "81ea2b2654b304f84aaf5a7c17c286317b69753639ecac0c03082c6050818517",
+  "adapter_format": "PEFT LoRA safetensors",
+  "r": 8,
+  "alpha": 16,
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "artifact_files": {
+    "adapter/adapter_config.json": "77db2940e1444a95ffd43c24283181e57ba2f0206228fac63b6b4f1b916960f9",
+    "adapter/adapter_model.safetensors": "844529e7d25ad83aa265b6968c1923fa8b21ac262e6fb09bad866172a0d40e46",
+    "LICENSE-BASE.txt": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+  },
+  "evaluation": {
+    "cases": 128,
+    "base_exact": 0,
+    "previous_exact": 89,
+    "candidate_exact": 91,
+    "fixed_retention_previous": 84,
+    "fixed_retention_candidate": 84,
+    "fixed_retention_n": 112,
+    "fresh_finance_previous": 5,
+    "fresh_finance_candidate": 7,
+    "fresh_finance_n": 16,
+    "individual_regressions": 0,
+    "steps_this_round": 64,
+    "total_project_verified_steps": 3666,
+    "teacher_oracles": 80,
+    "tensors": 112,
+    "adapter_values": 2523136,
+    "changed_values": 2523134
+  },
+  "limitations": [
+    "Only exact structured text and synthetic contract tasks measured.",
+    "Not a complete independent neural foundation model, not a universal senior coder.",
+    "No confirmed financial application build, Windows installer generation, local endpoint, GGUF conversion or external client compatibility in this artifact.",
+    "No tool execution, PC control, browser or autonomous pentest functionality."
+  ]
+}

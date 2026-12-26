@@ -7,7 +7,7 @@ Adaptador experimental do projeto FiveDays REA, derivado do checkpoint de pesqui
 - Base: Qwen/Qwen2.5-Coder-7B-Instruct, revisão c03e6d358207e414f1eca0bb1891e29f1db0e242, licença Apache-2.0. Consulte [modelo original](https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct) e LICENSE-BASE.txt.
 - Adaptador PEFT LoRA rank 8, alpha 16, q_proj e v_proj. Arquivos reais em adapter/; os pesos completos da base não estão incluídos. O adaptador exige essa base, não outro modelo.
 - O tokenizer deve vir da revisão original indicada. O manifesto registra hashes e avaliação.
-- Este pacote serve para inferência textual e avaliação controlada. Não expõe PC, motor, shell, navegador, MCP ou ferramentas. Não há integração direta com OpenCode/LM Studio nesta versão; conversão e teste de cliente externo são próximos marcos.
+- Este pacote serve para inferência textual e avaliação controlada. Não expõe PC, motor, shell, navegador, MCP ou ferramentas. O formato GGUF LoRA está disponível, com conversão estrutural verificada. O uso em clientes externos ainda não foi certificado. Veja [instalação e compatibilidade](INSTALACAO.md).
 - [FiveDays Community Preview (aplicativo)](https://github.com/vhdepaula062-ai/FiveDays-REA-Community-Preview) · [Relatórios comunitários](https://github.com/vhdepaula062-ai/FiveDays-Community-Training-Reports).
 
 ## Evidência V77

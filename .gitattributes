@@ -1,0 +1,3 @@
+adapter/adapter_config.json -text
+adapter/adapter_model.safetensors -text
+LICENSE-BASE.txt -text
